@@ -1,0 +1,5 @@
+{
+  "id": "group10-acs730-cloud9env",
+  "configuration": "file:///home/ec2-user/environment/.c9",
+  "name": "group10-acs730-cloud9env"
+}
